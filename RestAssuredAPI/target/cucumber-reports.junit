@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="5.246" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-06-13T07:11:42.966093500Z">
+<testcase classname="CRUD operations using reqres API" name="GET user by ID" time="3.544">
+<system-out><![CDATA[
+Given I set the base URI to "https://reqres.in/api".........................passed
+When I send a GET request to endpoint "/users/2"............................passed
+Then the response status code should be 200.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="CRUD operations using reqres API" name="POST a new user" time="0.484">
+<system-out><![CDATA[
+Given I set the base URI to "https://reqres.in/api".........................passed
+When I send a POST request to endpoint "/users" with body:..................passed
+Then the response status code should be 201.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="CRUD operations using reqres API" name="PUT to update a user" time="0.415">
+<system-out><![CDATA[
+Given I set the base URI to "https://reqres.in/api".........................passed
+When I send a PUT request to endpoint "/users/7" with body:.................passed
+Then the response status code should be 200.................................passed
+]]></system-out>
+</testcase>
+<testcase classname="CRUD operations using reqres API" name="DELETE a user" time="0.446">
+<system-out><![CDATA[
+Given I set the base URI to "https://reqres.in/api".........................passed
+When I send a DELETE request to endpoint "/users/7".........................passed
+Then the response status code should be 204.................................passed
+]]></system-out>
+</testcase>
+</testsuite>

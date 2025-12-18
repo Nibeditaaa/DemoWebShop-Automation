@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="61.728" tests="6" skipped="0" failures="0" errors="0" timestamp="2025-06-13T07:20:28.973521900Z">
+<testcase classname="Login Functionality of Demo Web Shop" name="Login Successful - #1.1" time="7.217">
+<system-out><![CDATA[
+Given the user is on Login..................................................passed
+When the user enter email as "nibbe.sahoo@gmail.com" and password "Nibedita@123" and click login button.passed
+Then user should validate logout button.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login Functionality of Demo Web Shop" name="Login  Failure - #1.1" time="16.428">
+<system-out><![CDATA[
+Given the user is on Login..................................................passed
+When the user enter email as "nibbe.sahoo@gmail.com" and password "Ni@123" and click login button.passed
+Then the user validates the error message...................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Place Order" name="Order Placed Successfully - #1.1" time="16.912">
+<system-out><![CDATA[
+Given the user is on Login..................................................passed
+When the user enter email as "nibbe.sahoo@gmail.com" and password "Nibedita@123" and click login button.passed
+Then user should validate logout button.....................................passed
+When the user select the product............................................passed
+And adds the product to the cart............................................passed
+Then the product should be visible in the cart..............................passed
+When the user proceeds to checkout..........................................passed
+And selects shipping address and payment methods............................passed
+Then confirms the order.....................................................passed
+Then the user should see the message "Your order has been successfully processed!".passed
+]]></system-out>
+</testcase>
+<testcase classname="Place Order" name="Order Placed Failure - #1.1" time="7.056">
+<system-out><![CDATA[
+Given the user is on Login..................................................passed
+When the user enter email as "nibbe.sahoo@gmail.com" and password "Nibedita@123" and click login button.passed
+Then user should validate logout button.....................................passed
+When the user search the product............................................passed
+Then the user should see the error message "No products were found that matched your criteria.".passed
+]]></system-out>
+</testcase>
+<testcase classname="Registration" name="Create a new user account and login with the same credentials" time="8.305">
+<system-out><![CDATA[
+Given the user is on the registration page..................................passed
+When the user registers with valid details..................................passed
+Then the user account should be created successfully........................passed
+And the user logs in using the registered email and password................passed
+Then user should validate logout button.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Registration" name="Create a new user account and login with the wrong credentials" time="4.43">
+<system-out><![CDATA[
+Given the user is not on the registration page..............................passed
+When the user registers with invalid details................................passed
+Then the user account should not be created successfully....................passed
+And the user could not log in using the registered email and password.......passed
+Then user should try again..................................................passed
+]]></system-out>
+</testcase>
+</testsuite>
